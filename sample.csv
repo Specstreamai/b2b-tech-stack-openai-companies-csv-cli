@@ -1,0 +1,11 @@
+Company Name,Domain,Authority Score,Referring Domains,Vendor Used,Vendor Stack Count,AI Vendors Used,Source
+Cloudflare,cloudflare.com,100,1259432,OpenAI,13,"Anthropic, Groq, OpenAI, xAI",https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+GitHub,github.com,99,849382,OpenAI,23,"Anthropic, Cerebras, Fireworks AI, OpenAI, xAI",https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+Mailchimp,mailchimp.com,87,162521,OpenAI,24,OpenAI,https://mailchimp.com/legal/subprocessors/
+Jotform,jotform.com,86,153657,OpenAI,6,"Deepgram, ElevenLabs, OpenAI",https://www.jotform.com/subprocessors/
+Feedly,feedly.com,85,129173,OpenAI,21,"Anthropic, OpenAI",https://feedly.com/legal/subprocessors
+SurveyMonkey,surveymonkey.com,84,115015,OpenAI,20,"Anthropic, OpenAI",https://de.surveymonkey.com/mp/legal/subprocessor-list/
+Typeform,typeform.com,84,108222,OpenAI,23,OpenAI,https://trust.typeform.com/subprocessors
+Gallup.com,gallup.com,80,63124,OpenAI,12,"Anthropic, OpenAI",https://www.gallup.com/329909/sub-processor.aspx
+Evernote,evernote.com,79,57218,OpenAI,18,"ElevenLabs, OpenAI",https://evernote.com/privacy/vendors
+Box,box.com,79,52850,OpenAI,18,"Anthropic, OpenAI",https://web.mktg.box.com/en-ca/legal/subprocessors
